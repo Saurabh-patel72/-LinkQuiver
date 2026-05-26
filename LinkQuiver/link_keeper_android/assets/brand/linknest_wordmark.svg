@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="LinkNest logo">
+  <defs>
+    <linearGradient id="bg" x1="150" y1="88" x2="874" y2="936" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#083D4A"/>
+      <stop offset="0.52" stop-color="#0B615E"/>
+      <stop offset="1" stop-color="#14325E"/>
+    </linearGradient>
+    <linearGradient id="link" x1="260" y1="212" x2="762" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#37D7C2"/>
+      <stop offset="0.55" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFC557"/>
+    </linearGradient>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#02151A" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <circle cx="512" cy="406" r="278" fill="#F8FBF7" opacity="0.08"/>
+  <circle cx="512" cy="406" r="214" fill="#F8FBF7" opacity="0.08"/>
+
+  <g filter="url(#softShadow)">
+    <path fill="#F8FBF7" d="M512 158c137 0 248 96 248 214 0 72-41 136-104 175 14-39 5-84-27-116l-36-36c-43-43-114-43-157 0l-30 30 72 72 30-30c3-3 8-3 11 0l36 36c3 3 3 8 0 11l-86 86c-3 3-8 3-11 0l-36-36c-3-3-3-8 0-11l30-30-72-72-30 30c-42 42-43 111-3 154-52-22-94-57-121-100-10-16-18-33-23-51-19-32-29-67-29-102 0-118 111-214 248-214z"/>
+    <path fill="url(#link)" d="M366 275c45-45 119-45 164 0l34 34-72 72-34-34c-5-5-13-5-18 0l-85 85c-5 5-5 13 0 18l34 34-72 72-34-34c-45-45-45-119 0-164l83-83zm224 0c45-45 119-45 164 0l34 34c45 45 45 119 0 164l-83 83c-45 45-119 45-164 0l-34-34 72-72 34 34c5 5 13 5 18 0l85-85c5-5 5-13 0-18l-34-34c-5-5-13-5-18 0l-30 30-72-72 28-30z"/>
+    <path fill="#0A3A48" d="M444 431l72-72 120 120-72 72z"/>
+    <path fill="#F8FBF7" d="M237 655c78 48 170 66 276 54 116-13 207-56 273-128-22 98-118 181-249 199-131 18-247-32-300-125z"/>
+    <path fill="#FFC557" d="M259 708c82 37 171 48 269 31 83-14 150-45 200-91-41 72-118 126-217 143-105 18-198-14-252-83z"/>
+  </g>
+
+  <text x="512" y="888"
+        text-anchor="middle"
+        font-family="Inter, SF Pro Display, Avenir Next, Arial, sans-serif"
+        font-size="118"
+        font-weight="800"
+        letter-spacing="0"
+        fill="#FFFFFF">LinkNest</text>
+</svg>

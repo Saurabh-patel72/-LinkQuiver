@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="LinkNest notes logo">
+  <defs>
+    <linearGradient id="bg" x1="96" y1="72" x2="928" y2="952" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B4950"/>
+      <stop offset="1" stop-color="#112F58"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="260" y1="245" x2="560" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#36D7C4"/>
+      <stop offset="1" stop-color="#19AFA4"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="520" y1="255" x2="790" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC755"/>
+      <stop offset="1" stop-color="#F0A826"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#06151A" flood-opacity="0.32"/>
+    </filter>
+    <filter id="smallShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#06151A" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" rx="214" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="152" y="148" width="720" height="540" rx="86" fill="#F8FBF7"/>
+
+    <!-- Note card folded corner -->
+    <path d="M646 148h140c48 0 86 38 86 86v120L646 148z" fill="#E6F0ED"/>
+    <path d="M646 148v126c0 44 36 80 80 80h146L646 148z" fill="#FFFFFF" opacity="0.95"/>
+
+    <!-- Note lines -->
+    <rect x="242" y="236" width="260" height="22" rx="11" fill="#0E545C" opacity="0.16"/>
+    <rect x="242" y="286" width="210" height="20" rx="10" fill="#0E545C" opacity="0.13"/>
+    <rect x="242" y="336" width="154" height="20" rx="10" fill="#0E545C" opacity="0.10"/>
+
+    <!-- AI node mark -->
+    <g transform="translate(706 250)" opacity="0.92">
+      <path d="M30 42h54M57 15v54M42 30l30 30M72 30L42 60" stroke="#0E545C" stroke-width="10" stroke-linecap="round" opacity="0.20"/>
+      <circle cx="30" cy="42" r="14" fill="#36D7C4"/>
+      <circle cx="84" cy="42" r="14" fill="#FFC755"/>
+      <circle cx="57" cy="15" r="12" fill="#0E545C"/>
+      <circle cx="57" cy="69" r="12" fill="#0E545C"/>
+      <path d="M119 14l10 26 26 10-26 10-10 26-10-26-26-10 26-10 10-26z" fill="#FFC755"/>
+      <path d="M13 84l6 16 16 6-16 6-6 16-6-16-16-6 16-6 6-16z" fill="#36D7C4"/>
+    </g>
+
+    <!-- Link mark -->
+    <g filter="url(#smallShadow)">
+      <path fill="url(#teal)" d="M348 319c44-44 116-44 160 0l42 42-70 70-42-42c-7-7-18-7-25 0l-82 82c-7 7-7 18 0 25l42 42-70 70-42-42c-44-44-44-116 0-160l87-87z"/>
+      <path fill="url(#gold)" d="M574 319c44-44 116-44 160 0l42 42c44 44 44 116 0 160l-87 87c-44 44-116 44-160 0l-42-42 70-70 42 42c7 7 18 7 25 0l82-82c7-7 7-18 0-25l-42-42c-7-7-18-7-25 0l-34 34-70-70 39-34z"/>
+      <path fill="#0E4551" d="M455 446l70-70 122 122-70 70z"/>
+    </g>
+
+    <!-- Nest underline -->
+    <path fill="#0E4551" d="M210 600c88 44 186 56 294 37 94-17 172-56 231-114-37 85-126 153-243 174-123 22-228-16-282-97z"/>
+    <path fill="#FFC755" d="M244 656c82 35 171 43 267 25 75-14 136-43 183-86-41 65-112 113-202 129-98 18-184-8-248-68z"/>
+  </g>
+
+  <text x="512" y="864"
+        text-anchor="middle"
+        font-family="Inter, SF Pro Display, Avenir Next, Arial, sans-serif"
+        font-size="118"
+        font-weight="850"
+        letter-spacing="0"
+        fill="#FFFFFF">LinkNest</text>
+</svg>

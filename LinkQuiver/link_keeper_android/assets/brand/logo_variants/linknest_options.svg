@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="0 0 2048 2048" role="img" aria-label="LinkNest logo options">
+  <defs>
+    <linearGradient id="bg1" x1="120" y1="64" x2="904" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#073D4C"/>
+      <stop offset=".55" stop-color="#0A665F"/>
+      <stop offset="1" stop-color="#17335F"/>
+    </linearGradient>
+    <linearGradient id="bg2" x1="1144" y1="64" x2="1928" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9FBF7"/>
+      <stop offset="1" stop-color="#EAF4F0"/>
+    </linearGradient>
+    <linearGradient id="bg3" x1="120" y1="1088" x2="904" y2="1984" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102033"/>
+      <stop offset=".55" stop-color="#102A42"/>
+      <stop offset="1" stop-color="#0B544F"/>
+    </linearGradient>
+    <linearGradient id="bg4" x1="1144" y1="1088" x2="1928" y2="1984" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D3F46"/>
+      <stop offset="1" stop-color="#102B55"/>
+    </linearGradient>
+    <linearGradient id="linkWarm" x1="260" y1="190" x2="760" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#41DFC9"/>
+      <stop offset=".52" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFC657"/>
+    </linearGradient>
+    <linearGradient id="linkCool" x1="1284" y1="190" x2="1784" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16B8A6"/>
+      <stop offset=".55" stop-color="#0E5D6B"/>
+      <stop offset="1" stop-color="#F2AA32"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#06141A" flood-opacity=".35"/>
+    </filter>
+    <style>
+      .name { font-family: Inter, "SF Pro Display", "Avenir Next", Arial, sans-serif; font-weight: 850; letter-spacing: 0; }
+      .label { font-family: Inter, "SF Pro Display", Arial, sans-serif; font-size: 38px; font-weight: 800; letter-spacing: 0; }
+    </style>
+  </defs>
+
+  <rect width="2048" height="2048" fill="#EFF3EF"/>
+
+  <!-- Option 1 -->
+  <g transform="translate(0 0)">
+    <rect x="72" y="72" width="880" height="880" rx="202" fill="url(#bg1)"/>
+    <circle cx="512" cy="392" r="250" fill="#FFFFFF" opacity=".09"/>
+    <g filter="url(#shadow)">
+      <path fill="#FAFCF8" d="M512 158c137 0 248 96 248 214 0 70-39 133-100 172 9-36-1-76-30-105l-36-36c-44-44-116-44-160 0l-28 28 72 72 28-28c5-5 13-5 18 0l36 36c5 5 5 13 0 18l-84 84c-5 5-13 5-18 0l-36-36c-5-5-5-13 0-18l28-28-72-72-28 28c-40 40-44 103-14 147-82-37-137-105-137-182 0-118 111-214 248-214z"/>
+      <path fill="url(#linkWarm)" d="M366 274c45-45 119-45 164 0l34 34-72 72-34-34c-5-5-13-5-18 0l-85 85c-5 5-5 13 0 18l34 34-72 72-34-34c-45-45-45-119 0-164l83-83zm224 0c45-45 119-45 164 0l34 34c45 45 45 119 0 164l-83 83c-45 45-119 45-164 0l-34-34 72-72 34 34c5 5 13 5 18 0l85-85c5-5 5-13 0-18l-34-34c-5-5-13-5-18 0l-30 30-72-72 28-30z"/>
+      <path fill="#073D4C" d="M444 430l72-72 120 120-72 72z"/>
+      <path fill="#FAFCF8" d="M235 648c80 49 173 67 280 54 114-14 205-56 271-126-24 98-119 179-249 197-132 18-248-31-302-125z"/>
+      <path fill="#FFC657" d="M265 704c80 35 168 45 263 29 82-14 148-44 198-89-42 70-117 122-214 139-104 18-194-13-247-79z"/>
+    </g>
+    <text x="512" y="866" class="name" text-anchor="middle" font-size="118" fill="#FFFFFF">LinkNest</text>
+    <text x="112" y="1010" class="label" fill="#294149">1. Deep Badge</text>
+  </g>
+
+  <!-- Option 2 -->
+  <g transform="translate(1024 0)">
+    <rect x="72" y="72" width="880" height="880" rx="202" fill="url(#bg2)" stroke="#0D5B5F" stroke-width="22"/>
+    <circle cx="512" cy="384" r="238" fill="#0F6B64" opacity=".10"/>
+    <g filter="url(#shadow)">
+      <path fill="#FFFFFF" d="M512 152c134 0 242 92 242 206 0 65-35 123-90 161 4-32-7-66-32-91l-37-37c-43-43-113-43-156 0l-30 30 68 68 30-30c6-6 15-6 21 0l37 37c6 6 6 15 0 21l-84 84c-6 6-15 6-21 0l-37-37c-6-6-6-15 0-21l30-30-68-68-30 30c-38 38-42 96-13 138-72-35-120-96-120-165 0-114 108-206 242-206z"/>
+      <path fill="url(#linkCool)" d="M367 276c45-45 118-45 163 0l32 32-68 68-32-32c-7-7-17-7-24 0l-82 82c-7 7-7 17 0 24l32 32-68 68-32-32c-45-45-45-118 0-163l79-79zm221 0c45-45 118-45 163 0l32 32c45 45 45 118 0 163l-79 79c-45 45-118 45-163 0l-32-32 68-68 32 32c7 7 17 7 24 0l82-82c7-7 7-17 0-24l-32-32c-7-7-17-7-24 0l-28 28-68-68 25-28z"/>
+      <path fill="#0D5B5F" d="M447 431l68-68 112 112-68 68z"/>
+      <path fill="#0D5B5F" d="M240 650c76 48 166 67 270 55 112-13 201-55 264-124-21 95-113 176-239 195-130 19-243-29-295-126z"/>
+      <path fill="#F4AD35" d="M266 708c78 35 165 45 258 28 79-14 144-44 193-88-41 68-115 120-209 137-101 18-190-13-242-77z"/>
+    </g>
+    <text x="512" y="864" class="name" text-anchor="middle" font-size="112" fill="#0D3F46">LinkNest</text>
+    <text x="112" y="1010" class="label" fill="#294149">2. Fresh Light</text>
+  </g>
+
+  <!-- Option 3 -->
+  <g transform="translate(0 1024)">
+    <rect x="72" y="72" width="880" height="880" rx="202" fill="url(#bg3)"/>
+    <circle cx="512" cy="390" r="256" fill="#39D7C1" opacity=".12"/>
+    <g filter="url(#shadow)">
+      <path fill="#F7FBF7" d="M332 264h112v280h128v98H332V264zm244 0h110l-1 190 155-190h132L800 468l180 174H836L686 495v147H576V264z"/>
+      <path fill="#34D8C0" d="M224 648c90 57 193 79 306 66 112-13 201-56 266-130-15 105-111 196-247 216-145 21-267-38-325-152z"/>
+      <path fill="#FFC657" d="M258 718c82 39 173 50 270 33 82-15 149-47 199-95-44 76-121 132-220 149-105 18-195-17-249-87z"/>
+    </g>
+    <text x="512" y="868" class="name" text-anchor="middle" font-size="118" fill="#FFFFFF">LinkNest</text>
+    <text x="112" y="1010" class="label" fill="#294149">3. LN Mark</text>
+  </g>
+
+  <!-- Option 4 -->
+  <g transform="translate(1024 1024)">
+    <rect x="72" y="72" width="880" height="880" rx="202" fill="url(#bg4)"/>
+    <rect x="164" y="150" width="696" height="536" rx="90" fill="#F9FBF7"/>
+    <g filter="url(#shadow)">
+      <path fill="#23BFAF" d="M356 270c41-41 109-41 150 0l36 36-63 63-36-36c-7-7-18-7-25 0l-68 68c-7 7-7 18 0 25l36 36-63 63-36-36c-41-41-41-109 0-150l69-69z"/>
+      <path fill="#F2AA32" d="M571 270c41-41 109-41 150 0l36 36c41 41 41 109 0 150l-69 69c-41 41-109 41-150 0l-36-36 63-63 36 36c7 7 18 7 25 0l68-68c7-7 7-18 0-25l-36-36c-7-7-18-7-25 0l-28 28-63-63 29-28z"/>
+      <path fill="#0F4350" d="M452 414l63-63 106 106-63 63z"/>
+      <path fill="#0F4350" d="M231 603c86 43 182 55 287 36 91-17 166-54 223-110-35 83-121 149-234 170-119 22-221-15-276-96z"/>
+    </g>
+    <text x="512" y="834" class="name" text-anchor="middle" font-size="118" fill="#FFFFFF">LinkNest</text>
+    <text x="112" y="1010" class="label" fill="#294149">4. Clean Card</text>
+  </g>
+</svg>
